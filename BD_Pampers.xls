@@ -1,0 +1,301 @@
+﻿preferen,X1_cantidad,X2_precio,X3_valor,X4_piel,X5_estilo,X6_absorben,X7_escurrir,X8_confort,X9_cierre,CLU3_1,Tipo_papa
+5.0,3.0,3.0,4.0,4.0,3.0,3.0,3.0,4.0,2.0,1.0,Papá primerizo
+7  Muy preferida,7  Muy favorable,6.0,6.0,5.0,4.0,3.0,3.0,4.0,3.0,2.0,Papá promedio
+6.0,7  Muy favorable,6.0,6.0,5.0,5.0,3.0,3.0,4.0,3.0,2.0,Papá experto
+3.0,4.0,3.0,3.0,3.0,4.0,5.0,5.0,4.0,4.0,2.0,Papá promedio
+4.0,4.0,4.0,4.0,5.0,5.0,5.0,4.0,4.0,3.0,2.0,Papá experto
+1  No se prefiere,3.0,4.0,4.0,2.0,2.0,3.0,3.0,2.0,2.0,1.0,Papá primerizo
+2.0,5.0,5.0,6.0,5.0,5.0,4.0,4.0,3.0,3.0,2.0,Papá primerizo
+3.0,5.0,4.0,5.0,5.0,5.0,3.0,3.0,4.0,3.0,2.0,Papá promedio
+5.0,6.0,6.0,7  Muy favorable,4.0,3.0,4.0,4.0,4.0,4.0,2.0,Papá promedio
+3.0,5.0,5.0,5.0,3.0,4.0,4.0,4.0,3.0,4.0,2.0,Papá experto
+1  No se prefiere,4.0,4.0,3.0,1  Muy desafavorable,1  Muy desafavorable,3.0,3.0,3.0,1  Muy desafavorable,1.0,Papá experto
+6.0,5.0,5.0,5.0,6.0,7  Muy favorable,5.0,5.0,4.0,3.0,3.0,Papá promedio
+5.0,6.0,6.0,4.0,4.0,4.0,5.0,5.0,6.0,5.0,3.0,Papá primerizo
+1  No se prefiere,4.0,3.0,3.0,2.0,2.0,3.0,3.0,5.0,3.0,1.0,Papá experto
+2.0,3.0,4.0,5.0,2.0,2.0,4.0,4.0,4.0,3.0,2.0,Papá experto
+5.0,6.0,5.0,7  Muy favorable,6.0,5.0,5.0,4.0,4.0,4.0,3.0,Papá promedio
+1  No se prefiere,4.0,4.0,4.0,2.0,2.0,2.0,3.0,3.0,3.0,1.0,Papá primerizo
+7  Muy preferida,5.0,5.0,4.0,5.0,4.0,5.0,5.0,5.0,6.0,3.0,Papá promedio
+7  Muy preferida,6.0,6.0,6.0,7  Muy favorable,6.0,5.0,5.0,6.0,3.0,3.0,Papá promedio
+5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,4.0,3.0,Papá promedio
+7  Muy preferida,6.0,6.0,7  Muy favorable,6.0,5.0,6.0,6.0,4.0,4.0,3.0,Papá promedio
+2.0,4.0,4.0,5.0,4.0,4.0,2.0,2.0,1  Muy desafavorable,2.0,1.0,Papá experto
+1  No se prefiere,3.0,3.0,4.0,3.0,3.0,4.0,3.0,3.0,2.0,1.0,Papá promedio
+7  Muy preferida,5.0,6.0,5.0,5.0,5.0,4.0,5.0,4.0,3.0,2.0,Papá promedio
+6.0,5.0,6.0,6.0,6.0,6.0,5.0,5.0,5.0,2.0,3.0,Papá promedio
+4.0,5.0,5.0,6.0,5.0,5.0,5.0,5.0,6.0,5.0,3.0,Papá experto
+1  No se prefiere,5.0,6.0,6.0,3.0,3.0,2.0,2.0,2.0,3.0,1.0,Papá promedio
+3.0,3.0,3.0,3.0,3.0,2.0,2.0,2.0,3.0,3.0,1.0,Papá promedio
+6.0,6.0,6.0,7  Muy favorable,4.0,5.0,6.0,6.0,5.0,4.0,3.0,Papá promedio
+7  Muy preferida,5.0,5.0,5.0,6.0,6.0,5.0,5.0,5.0,5.0,3.0,Papá promedio
+3.0,4.0,4.0,5.0,4.0,4.0,4.0,4.0,4.0,3.0,2.0,Papá experto
+5.0,5.0,5.0,5.0,4.0,3.0,4.0,4.0,2.0,2.0,1.0,Papá primerizo
+7  Muy preferida,5.0,4.0,5.0,5.0,4.0,6.0,6.0,5.0,4.0,3.0,Papá promedio
+7  Muy preferida,6.0,5.0,4.0,4.0,4.0,4.0,4.0,5.0,5.0,2.0,Papá primerizo
+4.0,5.0,5.0,5.0,5.0,4.0,3.0,3.0,4.0,3.0,2.0,Papá primerizo
+3.0,5.0,5.0,4.0,4.0,3.0,4.0,4.0,2.0,1  Muy desafavorable,1.0,Papá experto
+7  Muy preferida,5.0,5.0,5.0,5.0,4.0,5.0,5.0,5.0,4.0,3.0,Papá experto
+7  Muy preferida,6.0,6.0,6.0,6.0,6.0,5.0,5.0,5.0,3.0,3.0,Papá experto
+5.0,6.0,6.0,6.0,3.0,3.0,5.0,5.0,5.0,5.0,3.0,Papá experto
+2.0,4.0,4.0,4.0,2.0,2.0,3.0,3.0,3.0,3.0,1.0,Papá promedio
+7  Muy preferida,6.0,6.0,6.0,5.0,5.0,5.0,5.0,4.0,3.0,3.0,Papá experto
+4.0,4.0,4.0,5.0,4.0,4.0,3.0,3.0,2.0,3.0,1.0,Papá promedio
+5.0,6.0,6.0,6.0,6.0,6.0,5.0,4.0,4.0,4.0,3.0,Papá primerizo
+4.0,4.0,4.0,4.0,4.0,4.0,3.0,3.0,2.0,2.0,1.0,Papá experto
+4.0,5.0,5.0,7  Muy favorable,3.0,4.0,4.0,4.0,4.0,4.0,2.0,Papá experto
+2.0,4.0,3.0,3.0,2.0,2.0,4.0,4.0,4.0,4.0,1.0,Papá experto
+6.0,7  Muy favorable,7  Muy favorable,6.0,5.0,4.0,5.0,5.0,5.0,2.0,3.0,Papá experto
+5.0,5.0,5.0,6.0,3.0,4.0,3.0,3.0,3.0,2.0,2.0,Papá experto
+4.0,4.0,4.0,4.0,5.0,4.0,5.0,5.0,5.0,3.0,2.0,Papá experto
+4.0,5.0,5.0,6.0,3.0,2.0,4.0,4.0,3.0,4.0,2.0,Papá promedio
+7  Muy preferida,6.0,6.0,6.0,6.0,5.0,5.0,4.0,4.0,4.0,3.0,Papá experto
+2.0,5.0,5.0,5.0,3.0,3.0,3.0,3.0,3.0,3.0,2.0,Papá experto
+6.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,5.0,4.0,2.0,Papá primerizo
+2.0,1  Muy desafavorable,1  Muy desafavorable,1  Muy desafavorable,4.0,4.0,2.0,3.0,2.0,1  Muy desafavorable,1.0,Papá primerizo
+6.0,5.0,5.0,4.0,5.0,5.0,4.0,4.0,3.0,3.0,2.0,Papá primerizo
+5.0,5.0,5.0,5.0,7  Muy favorable,6.0,5.0,5.0,4.0,3.0,3.0,Papá experto
+7  Muy preferida,6.0,7  Muy favorable,6.0,7  Muy favorable,6.0,4.0,4.0,4.0,3.0,3.0,Papá promedio
+3.0,5.0,5.0,5.0,3.0,2.0,3.0,3.0,3.0,3.0,2.0,Papá promedio
+2.0,4.0,4.0,3.0,2.0,2.0,4.0,4.0,2.0,2.0,1.0,Papá primerizo
+2.0,4.0,4.0,5.0,3.0,4.0,3.0,3.0,2.0,1  Muy desafavorable,1.0,Papá experto
+3.0,4.0,4.0,5.0,2.0,2.0,4.0,4.0,5.0,3.0,2.0,Papá promedio
+1  No se prefiere,3.0,3.0,4.0,2.0,3.0,3.0,3.0,3.0,4.0,1.0,Papá experto
+3.0,5.0,5.0,5.0,4.0,5.0,4.0,3.0,4.0,3.0,2.0,Papá promedio
+5.0,5.0,6.0,6.0,3.0,4.0,5.0,5.0,4.0,3.0,2.0,Papá primerizo
+5.0,4.0,4.0,4.0,5.0,4.0,6.0,6.0,5.0,5.0,3.0,Papá experto
+4.0,5.0,6.0,7  Muy favorable,3.0,4.0,4.0,4.0,5.0,3.0,2.0,Papá promedio
+2.0,3.0,3.0,3.0,2.0,3.0,3.0,3.0,4.0,2.0,1.0,Papá primerizo
+3.0,4.0,4.0,4.0,1  Muy desafavorable,1  Muy desafavorable,2.0,2.0,2.0,4.0,1.0,Papá primerizo
+1  No se prefiere,2.0,3.0,2.0,3.0,3.0,4.0,4.0,4.0,4.0,1.0,Papá promedio
+6.0,6.0,6.0,4.0,6.0,6.0,5.0,5.0,5.0,4.0,3.0,Papá primerizo
+5.0,5.0,5.0,4.0,3.0,3.0,5.0,5.0,3.0,4.0,2.0,Papá experto
+6.0,6.0,5.0,4.0,7  Muy favorable,6.0,4.0,4.0,4.0,3.0,2.0,Papá primerizo
+5.0,5.0,5.0,3.0,3.0,3.0,5.0,6.0,5.0,4.0,2.0,Papá experto
+1  No se prefiere,3.0,3.0,2.0,3.0,4.0,3.0,3.0,3.0,3.0,1.0,Papá primerizo
+1  No se prefiere,4.0,4.0,4.0,3.0,4.0,3.0,3.0,3.0,3.0,1.0,Papá experto
+7  Muy preferida,5.0,5.0,5.0,5.0,5.0,5.0,5.0,6.0,6.0,3.0,Papá promedio
+3.0,5.0,5.0,6.0,3.0,3.0,4.0,4.0,5.0,5.0,2.0,Papá experto
+3.0,4.0,4.0,3.0,6.0,5.0,4.0,4.0,4.0,6.0,2.0,Papá primerizo
+5.0,5.0,5.0,5.0,5.0,5.0,3.0,4.0,2.0,4.0,2.0,Papá promedio
+7  Muy preferida,6.0,5.0,6.0,5.0,4.0,6.0,6.0,4.0,5.0,3.0,Papá promedio
+1  No se prefiere,4.0,4.0,4.0,2.0,3.0,2.0,2.0,3.0,3.0,1.0,Papá primerizo
+5.0,5.0,5.0,6.0,7  Muy favorable,6.0,4.0,4.0,3.0,2.0,2.0,Papá experto
+7  Muy preferida,6.0,6.0,6.0,6.0,5.0,6.0,6.0,6.0,4.0,3.0,Papá experto
+5.0,5.0,5.0,6.0,3.0,3.0,4.0,3.0,3.0,3.0,2.0,Papá primerizo
+1  No se prefiere,3.0,3.0,4.0,2.0,3.0,3.0,3.0,2.0,3.0,1.0,Papá experto
+6.0,6.0,6.0,5.0,7  Muy favorable,5.0,4.0,4.0,4.0,4.0,3.0,Papá primerizo
+5.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,3.0,2.0,2.0,Papá primerizo
+2.0,5.0,5.0,5.0,4.0,4.0,3.0,3.0,3.0,4.0,2.0,Papá experto
+4.0,4.0,4.0,5.0,6.0,5.0,3.0,4.0,2.0,4.0,2.0,Papá primerizo
+2.0,5.0,4.0,4.0,3.0,3.0,2.0,2.0,2.0,3.0,1.0,Papá primerizo
+5.0,5.0,5.0,5.0,6.0,5.0,4.0,4.0,3.0,3.0,2.0,Papá experto
+6.0,6.0,7  Muy favorable,6.0,5.0,5.0,4.0,4.0,5.0,4.0,3.0,Papá experto
+1  No se prefiere,3.0,3.0,3.0,3.0,4.0,3.0,3.0,3.0,2.0,1.0,Papá primerizo
+4.0,5.0,5.0,6.0,5.0,4.0,4.0,4.0,3.0,3.0,2.0,Papá primerizo
+5.0,5.0,5.0,5.0,4.0,3.0,4.0,4.0,5.0,5.0,2.0,Papá experto
+6.0,7  Muy favorable,7  Muy favorable,6.0,6.0,6.0,5.0,4.0,5.0,6.0,3.0,Papá promedio
+5.0,6.0,5.0,4.0,6.0,5.0,5.0,5.0,5.0,5.0,3.0,Papá experto
+4.0,5.0,5.0,6.0,5.0,5.0,4.0,4.0,4.0,4.0,2.0,Papá promedio
+6.0,6.0,7  Muy favorable,6.0,5.0,5.0,6.0,6.0,7  Muy favorable,5.0,3.0,Papá promedio
+4.0,5.0,5.0,4.0,5.0,4.0,3.0,3.0,2.0,3.0,2.0,Papá promedio
+3.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,3.0,3.0,2.0,Papá primerizo
+4.0,5.0,5.0,3.0,4.0,3.0,4.0,4.0,4.0,5.0,2.0,Papá promedio
+7  Muy preferida,6.0,6.0,6.0,7  Muy favorable,7  Muy favorable,6.0,6.0,7  Muy favorable,7  Muy favorable,3.0,Papá primerizo
+6.0,6.0,6.0,7  Muy favorable,5.0,5.0,4.0,4.0,4.0,4.0,3.0,Papá primerizo
+1  No se prefiere,5.0,5.0,5.0,4.0,3.0,3.0,3.0,2.0,2.0,1.0,Papá primerizo
+7  Muy preferida,5.0,6.0,5.0,7  Muy favorable,7  Muy favorable,6.0,5.0,4.0,5.0,3.0,Papá primerizo
+6.0,6.0,6.0,6.0,7  Muy favorable,6.0,6.0,6.0,6.0,5.0,3.0,Papá promedio
+6.0,5.0,5.0,5.0,5.0,4.0,6.0,5.0,4.0,4.0,3.0,Papá promedio
+5.0,5.0,4.0,3.0,4.0,4.0,5.0,4.0,4.0,2.0,2.0,Papá experto
+4.0,3.0,3.0,3.0,3.0,4.0,5.0,5.0,6.0,4.0,2.0,Papá promedio
+2.0,5.0,6.0,6.0,4.0,3.0,2.0,2.0,1  Muy desafavorable,1  Muy desafavorable,1.0,Papá experto
+2.0,4.0,4.0,4.0,4.0,4.0,3.0,3.0,3.0,3.0,1.0,Papá promedio
+3.0,5.0,5.0,4.0,5.0,4.0,4.0,4.0,3.0,3.0,2.0,Papá primerizo
+7  Muy preferida,6.0,6.0,6.0,7  Muy favorable,6.0,4.0,4.0,3.0,3.0,3.0,Papá primerizo
+1  No se prefiere,3.0,4.0,5.0,3.0,3.0,2.0,2.0,3.0,1  Muy desafavorable,1.0,Papá primerizo
+2.0,2.0,3.0,4.0,2.0,2.0,4.0,4.0,4.0,3.0,1.0,Papá promedio
+6.0,6.0,6.0,6.0,3.0,2.0,5.0,5.0,3.0,3.0,2.0,Papá promedio
+7  Muy preferida,5.0,5.0,5.0,6.0,6.0,5.0,5.0,5.0,4.0,3.0,Papá primerizo
+4.0,4.0,4.0,5.0,3.0,3.0,4.0,4.0,5.0,4.0,2.0,Papá promedio
+5.0,5.0,5.0,5.0,4.0,4.0,4.0,4.0,3.0,2.0,1.0,Papá primerizo
+6.0,4.0,4.0,5.0,3.0,4.0,5.0,5.0,4.0,3.0,2.0,Papá primerizo
+3.0,5.0,5.0,5.0,5.0,6.0,4.0,4.0,5.0,4.0,2.0,Papá promedio
+5.0,6.0,6.0,5.0,6.0,6.0,4.0,4.0,3.0,4.0,3.0,Papá primerizo
+4.0,5.0,5.0,6.0,4.0,4.0,3.0,3.0,3.0,3.0,2.0,Papá experto
+7  Muy preferida,5.0,5.0,5.0,4.0,4.0,6.0,6.0,4.0,4.0,3.0,Papá experto
+3.0,5.0,5.0,5.0,4.0,4.0,6.0,6.0,6.0,4.0,3.0,Papá experto
+6.0,6.0,6.0,7  Muy favorable,5.0,4.0,5.0,5.0,5.0,5.0,3.0,Papá promedio
+7  Muy preferida,6.0,6.0,5.0,6.0,5.0,5.0,6.0,6.0,5.0,3.0,Papá experto
+1  No se prefiere,4.0,4.0,4.0,3.0,3.0,3.0,3.0,3.0,2.0,1.0,Papá promedio
+1  No se prefiere,3.0,3.0,4.0,4.0,3.0,2.0,2.0,3.0,2.0,1.0,Papá promedio
+6.0,5.0,5.0,7  Muy favorable,1  Muy desafavorable,1  Muy desafavorable,4.0,4.0,4.0,4.0,2.0,Papá primerizo
+7  Muy preferida,5.0,5.0,5.0,5.0,5.0,6.0,5.0,5.0,4.0,3.0,Papá promedio
+6.0,5.0,5.0,5.0,7  Muy favorable,6.0,5.0,5.0,5.0,5.0,3.0,Papá primerizo
+4.0,5.0,4.0,3.0,3.0,3.0,4.0,4.0,4.0,2.0,2.0,Papá promedio
+4.0,6.0,6.0,7  Muy favorable,5.0,4.0,5.0,4.0,4.0,4.0,2.0,Papá promedio
+7  Muy preferida,5.0,5.0,5.0,5.0,5.0,6.0,6.0,5.0,4.0,3.0,Papá primerizo
+7  Muy preferida,6.0,6.0,7  Muy favorable,4.0,4.0,7  Muy favorable,6.0,6.0,4.0,3.0,Papá primerizo
+7  Muy preferida,5.0,4.0,4.0,6.0,5.0,5.0,5.0,5.0,5.0,3.0,Papá promedio
+6.0,5.0,5.0,5.0,5.0,5.0,6.0,6.0,6.0,6.0,3.0,Papá experto
+3.0,4.0,4.0,3.0,3.0,3.0,4.0,4.0,3.0,3.0,1.0,Papá primerizo
+6.0,4.0,4.0,3.0,4.0,4.0,3.0,3.0,3.0,3.0,1.0,Papá promedio
+7  Muy preferida,4.0,4.0,4.0,5.0,5.0,5.0,5.0,5.0,3.0,2.0,Papá promedio
+6.0,5.0,6.0,7  Muy favorable,5.0,5.0,6.0,6.0,6.0,6.0,3.0,Papá promedio
+3.0,4.0,5.0,4.0,3.0,4.0,3.0,3.0,4.0,2.0,1.0,Papá primerizo
+6.0,4.0,4.0,5.0,5.0,5.0,5.0,5.0,5.0,3.0,2.0,Papá promedio
+4.0,5.0,5.0,5.0,5.0,5.0,4.0,4.0,5.0,3.0,2.0,Papá experto
+4.0,4.0,4.0,4.0,5.0,5.0,3.0,4.0,5.0,6.0,2.0,Papá promedio
+7  Muy preferida,6.0,6.0,5.0,7  Muy favorable,6.0,5.0,5.0,6.0,3.0,3.0,Papá experto
+3.0,4.0,4.0,4.0,3.0,3.0,4.0,4.0,4.0,4.0,2.0,Papá promedio
+3.0,4.0,4.0,4.0,4.0,5.0,4.0,4.0,4.0,3.0,2.0,Papá experto
+5.0,7  Muy favorable,6.0,6.0,3.0,3.0,4.0,3.0,3.0,2.0,2.0,Papá experto
+1  No se prefiere,4.0,4.0,4.0,3.0,2.0,2.0,2.0,3.0,2.0,1.0,Papá primerizo
+2.0,4.0,4.0,4.0,3.0,4.0,2.0,3.0,3.0,4.0,1.0,Papá promedio
+1  No se prefiere,3.0,4.0,2.0,3.0,3.0,2.0,3.0,3.0,3.0,1.0,Papá experto
+1  No se prefiere,5.0,5.0,5.0,2.0,3.0,3.0,2.0,2.0,2.0,1.0,Papá promedio
+6.0,4.0,5.0,4.0,7  Muy favorable,6.0,5.0,5.0,4.0,4.0,3.0,Papá promedio
+4.0,6.0,6.0,5.0,5.0,5.0,3.0,3.0,2.0,3.0,2.0,Papá primerizo
+4.0,5.0,5.0,5.0,5.0,5.0,4.0,4.0,4.0,3.0,2.0,Papá primerizo
+1  No se prefiere,4.0,5.0,4.0,3.0,3.0,2.0,2.0,1  Muy desafavorable,1  Muy desafavorable,1.0,Papá promedio
+3.0,5.0,4.0,6.0,3.0,4.0,5.0,5.0,6.0,5.0,3.0,Papá primerizo
+1  No se prefiere,4.0,3.0,3.0,1  Muy desafavorable,1  Muy desafavorable,2.0,2.0,3.0,2.0,1.0,Papá experto
+2.0,2.0,3.0,3.0,2.0,2.0,2.0,2.0,2.0,2.0,1.0,Papá primerizo
+7  Muy preferida,7  Muy favorable,6.0,7  Muy favorable,6.0,5.0,5.0,5.0,6.0,3.0,3.0,Papá promedio
+5.0,6.0,6.0,6.0,4.0,4.0,3.0,3.0,4.0,4.0,2.0,Papá promedio
+5.0,5.0,4.0,4.0,3.0,3.0,4.0,4.0,5.0,6.0,2.0,Papá experto
+7  Muy preferida,7  Muy favorable,6.0,7  Muy favorable,6.0,5.0,4.0,4.0,4.0,3.0,3.0,Papá promedio
+7  Muy preferida,7  Muy favorable,6.0,7  Muy favorable,7  Muy favorable,7  Muy favorable,6.0,6.0,6.0,6.0,3.0,Papá primerizo
+5.0,4.0,4.0,4.0,5.0,5.0,4.0,4.0,4.0,2.0,2.0,Papá promedio
+4.0,4.0,5.0,5.0,4.0,4.0,5.0,5.0,5.0,4.0,3.0,Papá primerizo
+3.0,4.0,4.0,4.0,4.0,4.0,3.0,3.0,3.0,2.0,1.0,Papá primerizo
+2.0,4.0,3.0,4.0,4.0,5.0,4.0,4.0,4.0,4.0,2.0,Papá primerizo
+5.0,5.0,5.0,6.0,6.0,5.0,4.0,4.0,3.0,2.0,2.0,Papá primerizo
+5.0,5.0,5.0,4.0,5.0,4.0,5.0,5.0,6.0,5.0,3.0,Papá primerizo
+3.0,5.0,5.0,5.0,2.0,1  Muy desafavorable,3.0,3.0,4.0,3.0,2.0,Papá experto
+4.0,6.0,6.0,6.0,5.0,5.0,4.0,4.0,4.0,4.0,3.0,Papá primerizo
+5.0,6.0,5.0,5.0,5.0,5.0,3.0,3.0,4.0,3.0,2.0,Papá experto
+2.0,4.0,4.0,6.0,4.0,4.0,4.0,4.0,3.0,4.0,2.0,Papá primerizo
+5.0,6.0,6.0,7  Muy favorable,4.0,4.0,4.0,4.0,3.0,3.0,2.0,Papá primerizo
+4.0,5.0,5.0,4.0,4.0,3.0,3.0,2.0,3.0,2.0,1.0,Papá experto
+5.0,6.0,6.0,5.0,5.0,4.0,3.0,3.0,3.0,2.0,2.0,Papá primerizo
+2.0,5.0,5.0,5.0,2.0,3.0,4.0,4.0,3.0,2.0,2.0,Papá experto
+6.0,6.0,5.0,5.0,6.0,5.0,4.0,4.0,3.0,3.0,2.0,Papá promedio
+2.0,5.0,5.0,5.0,3.0,3.0,3.0,3.0,3.0,3.0,2.0,Papá experto
+4.0,6.0,5.0,4.0,5.0,6.0,4.0,4.0,4.0,3.0,2.0,Papá experto
+3.0,4.0,4.0,4.0,5.0,5.0,3.0,3.0,4.0,3.0,2.0,Papá promedio
+3.0,5.0,5.0,5.0,5.0,5.0,4.0,4.0,4.0,3.0,2.0,Papá experto
+2.0,5.0,6.0,5.0,3.0,3.0,3.0,2.0,3.0,3.0,1.0,Papá primerizo
+2.0,4.0,4.0,4.0,5.0,5.0,3.0,3.0,3.0,4.0,2.0,Papá experto
+6.0,5.0,4.0,5.0,6.0,5.0,4.0,4.0,3.0,3.0,2.0,Papá experto
+3.0,4.0,4.0,4.0,4.0,4.0,3.0,3.0,3.0,2.0,1.0,Papá primerizo
+7  Muy preferida,7  Muy favorable,7  Muy favorable,6.0,4.0,5.0,4.0,4.0,5.0,4.0,3.0,Papá experto
+1  No se prefiere,4.0,4.0,4.0,2.0,2.0,3.0,4.0,3.0,2.0,1.0,Papá experto
+3.0,5.0,5.0,5.0,4.0,4.0,3.0,4.0,4.0,5.0,2.0,Papá primerizo
+1  No se prefiere,4.0,4.0,3.0,3.0,4.0,1  Muy desafavorable,1  Muy desafavorable,1  Muy desafavorable,2.0,1.0,Papá experto
+2.0,5.0,4.0,4.0,3.0,3.0,3.0,3.0,2.0,2.0,1.0,Papá promedio
+4.0,5.0,5.0,5.0,5.0,4.0,4.0,4.0,4.0,3.0,2.0,Papá primerizo
+1  No se prefiere,3.0,4.0,4.0,3.0,2.0,4.0,3.0,3.0,2.0,1.0,Papá promedio
+4.0,4.0,4.0,6.0,5.0,4.0,4.0,4.0,3.0,3.0,2.0,Papá promedio
+5.0,6.0,6.0,6.0,5.0,6.0,4.0,4.0,4.0,3.0,3.0,Papá primerizo
+6.0,5.0,5.0,5.0,4.0,5.0,5.0,5.0,6.0,5.0,3.0,Papá primerizo
+1  No se prefiere,3.0,3.0,3.0,2.0,1  Muy desafavorable,4.0,4.0,4.0,3.0,1.0,Papá promedio
+1  No se prefiere,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,2.0,1.0,Papá experto
+1  No se prefiere,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,1.0,Papá experto
+3.0,4.0,4.0,4.0,3.0,3.0,2.0,2.0,3.0,2.0,1.0,Papá promedio
+4.0,5.0,5.0,4.0,6.0,5.0,3.0,4.0,5.0,5.0,2.0,Papá primerizo
+6.0,6.0,6.0,6.0,7  Muy favorable,6.0,6.0,6.0,5.0,5.0,3.0,Papá experto
+3.0,4.0,5.0,4.0,5.0,5.0,3.0,3.0,4.0,4.0,2.0,Papá primerizo
+6.0,4.0,4.0,5.0,3.0,3.0,5.0,5.0,5.0,6.0,3.0,Papá experto
+3.0,4.0,4.0,4.0,3.0,3.0,3.0,4.0,3.0,2.0,1.0,Papá primerizo
+4.0,6.0,6.0,6.0,4.0,4.0,3.0,4.0,3.0,4.0,2.0,Papá experto
+1  No se prefiere,4.0,4.0,3.0,3.0,3.0,2.0,2.0,2.0,3.0,1.0,Papá promedio
+4.0,6.0,5.0,5.0,4.0,4.0,4.0,4.0,5.0,5.0,2.0,Papá experto
+5.0,5.0,5.0,5.0,5.0,5.0,4.0,4.0,4.0,2.0,2.0,Papá experto
+5.0,5.0,5.0,6.0,6.0,6.0,5.0,5.0,5.0,4.0,3.0,Papá promedio
+6.0,6.0,5.0,5.0,5.0,4.0,6.0,6.0,6.0,4.0,3.0,Papá primerizo
+2.0,3.0,4.0,3.0,2.0,3.0,4.0,4.0,3.0,3.0,1.0,Papá promedio
+7  Muy preferida,6.0,6.0,7  Muy favorable,5.0,4.0,7  Muy favorable,6.0,5.0,4.0,3.0,Papá primerizo
+3.0,5.0,5.0,5.0,3.0,3.0,3.0,3.0,4.0,3.0,2.0,Papá primerizo
+1  No se prefiere,5.0,5.0,4.0,4.0,4.0,3.0,3.0,3.0,4.0,2.0,Papá experto
+7  Muy preferida,5.0,5.0,5.0,5.0,5.0,6.0,6.0,6.0,5.0,3.0,Papá promedio
+2.0,3.0,3.0,3.0,3.0,3.0,2.0,2.0,2.0,2.0,1.0,Papá experto
+4.0,4.0,4.0,5.0,4.0,4.0,3.0,3.0,4.0,3.0,1.0,Papá primerizo
+5.0,5.0,5.0,5.0,5.0,4.0,5.0,5.0,3.0,3.0,2.0,Papá promedio
+2.0,4.0,5.0,6.0,3.0,3.0,4.0,4.0,4.0,4.0,2.0,Papá promedio
+2.0,4.0,4.0,3.0,1  Muy desafavorable,1  Muy desafavorable,2.0,2.0,2.0,2.0,1.0,Papá primerizo
+6.0,6.0,6.0,7  Muy favorable,7  Muy favorable,6.0,5.0,5.0,4.0,4.0,3.0,Papá primerizo
+7  Muy preferida,6.0,6.0,5.0,7  Muy favorable,7  Muy favorable,5.0,5.0,4.0,4.0,3.0,Papá primerizo
+1  No se prefiere,3.0,3.0,3.0,2.0,2.0,2.0,2.0,2.0,2.0,1.0,Papá promedio
+3.0,5.0,5.0,4.0,3.0,3.0,3.0,3.0,4.0,3.0,2.0,Papá promedio
+1  No se prefiere,4.0,4.0,4.0,4.0,4.0,1  Muy desafavorable,1  Muy desafavorable,2.0,3.0,1.0,Papá primerizo
+5.0,5.0,5.0,6.0,5.0,4.0,5.0,5.0,4.0,4.0,2.0,Papá primerizo
+1  No se prefiere,3.0,3.0,4.0,3.0,3.0,3.0,3.0,5.0,2.0,1.0,Papá experto
+2.0,5.0,4.0,4.0,3.0,4.0,4.0,4.0,5.0,3.0,2.0,Papá primerizo
+5.0,5.0,4.0,4.0,5.0,4.0,4.0,3.0,4.0,3.0,2.0,Papá promedio
+2.0,3.0,4.0,5.0,3.0,4.0,3.0,2.0,2.0,3.0,1.0,Papá promedio
+5.0,5.0,5.0,5.0,4.0,5.0,5.0,5.0,5.0,3.0,3.0,Papá experto
+2.0,4.0,4.0,3.0,4.0,4.0,4.0,4.0,3.0,2.0,2.0,Papá promedio
+6.0,6.0,5.0,6.0,7  Muy favorable,7  Muy favorable,6.0,6.0,5.0,3.0,3.0,Papá primerizo
+3.0,5.0,5.0,6.0,4.0,4.0,2.0,2.0,4.0,4.0,2.0,Papá experto
+3.0,6.0,5.0,5.0,2.0,3.0,4.0,4.0,3.0,2.0,2.0,Papá experto
+1  No se prefiere,3.0,2.0,4.0,2.0,2.0,2.0,2.0,2.0,2.0,1.0,Papá experto
+1  No se prefiere,4.0,4.0,3.0,1  Muy desafavorable,2.0,2.0,2.0,3.0,3.0,1.0,Papá primerizo
+2.0,3.0,3.0,3.0,6.0,6.0,3.0,3.0,3.0,1  Muy desafavorable,1.0,Papá experto
+1  No se prefiere,3.0,4.0,4.0,2.0,2.0,2.0,2.0,2.0,3.0,1.0,Papá experto
+6.0,6.0,6.0,5.0,3.0,3.0,4.0,4.0,4.0,6.0,2.0,Papá promedio
+2.0,4.0,3.0,4.0,4.0,4.0,4.0,4.0,4.0,2.0,2.0,Papá promedio
+3.0,5.0,6.0,6.0,2.0,3.0,4.0,3.0,4.0,5.0,2.0,Papá primerizo
+2.0,4.0,4.0,5.0,4.0,4.0,2.0,3.0,3.0,2.0,1.0,Papá primerizo
+1  No se prefiere,4.0,4.0,3.0,1  Muy desafavorable,2.0,3.0,2.0,2.0,2.0,1.0,Papá experto
+1  No se prefiere,3.0,3.0,3.0,4.0,4.0,2.0,2.0,2.0,3.0,1.0,Papá experto
+5.0,5.0,6.0,6.0,4.0,4.0,4.0,4.0,5.0,4.0,2.0,Papá promedio
+6.0,5.0,6.0,6.0,7  Muy favorable,7  Muy favorable,5.0,5.0,6.0,5.0,3.0,Papá experto
+3.0,4.0,4.0,5.0,3.0,2.0,5.0,5.0,5.0,4.0,2.0,Papá promedio
+5.0,6.0,5.0,5.0,5.0,4.0,2.0,2.0,3.0,3.0,2.0,Papá primerizo
+4.0,5.0,4.0,5.0,4.0,3.0,3.0,3.0,3.0,2.0,1.0,Papá experto
+7  Muy preferida,6.0,6.0,5.0,5.0,5.0,5.0,5.0,6.0,4.0,3.0,Papá promedio
+6.0,5.0,6.0,6.0,7  Muy favorable,6.0,5.0,5.0,5.0,5.0,3.0,Papá promedio
+3.0,4.0,4.0,3.0,2.0,3.0,3.0,3.0,2.0,3.0,1.0,Papá promedio
+4.0,5.0,5.0,5.0,4.0,4.0,3.0,2.0,2.0,2.0,1.0,Papá experto
+5.0,6.0,6.0,7  Muy favorable,6.0,6.0,4.0,4.0,3.0,4.0,3.0,Papá promedio
+3.0,5.0,4.0,5.0,4.0,4.0,3.0,3.0,2.0,2.0,1.0,Papá promedio
+3.0,5.0,6.0,5.0,3.0,4.0,3.0,3.0,4.0,4.0,2.0,Papá promedio
+4.0,6.0,6.0,7  Muy favorable,3.0,4.0,4.0,5.0,6.0,4.0,2.0,Papá promedio
+1  No se prefiere,2.0,3.0,4.0,2.0,3.0,2.0,2.0,2.0,2.0,1.0,Papá promedio
+1  No se prefiere,5.0,4.0,6.0,2.0,1  Muy desafavorable,3.0,3.0,4.0,3.0,2.0,Papá experto
+4.0,5.0,5.0,5.0,2.0,3.0,5.0,5.0,4.0,2.0,2.0,Papá promedio
+5.0,6.0,5.0,5.0,5.0,4.0,5.0,5.0,4.0,3.0,3.0,Papá experto
+5.0,5.0,5.0,6.0,4.0,5.0,3.0,3.0,3.0,3.0,2.0,Papá experto
+7  Muy preferida,5.0,5.0,4.0,5.0,5.0,7  Muy favorable,7  Muy favorable,6.0,6.0,3.0,Papá promedio
+5.0,5.0,6.0,6.0,4.0,4.0,3.0,3.0,4.0,2.0,2.0,Papá promedio
+7  Muy preferida,7  Muy favorable,6.0,7  Muy favorable,6.0,7  Muy favorable,6.0,6.0,6.0,4.0,3.0,Papá promedio
+7  Muy preferida,6.0,5.0,6.0,3.0,3.0,5.0,5.0,5.0,4.0,3.0,Papá primerizo
+5.0,6.0,5.0,6.0,3.0,4.0,4.0,4.0,4.0,3.0,2.0,Papá primerizo
+6.0,5.0,5.0,5.0,6.0,5.0,5.0,6.0,5.0,5.0,3.0,Papá primerizo
+3.0,5.0,5.0,4.0,4.0,4.0,2.0,2.0,4.0,4.0,2.0,Papá experto
+7  Muy preferida,6.0,6.0,7  Muy favorable,6.0,5.0,2.0,2.0,3.0,2.0,2.0,Papá experto
+3.0,6.0,6.0,7  Muy favorable,4.0,5.0,3.0,3.0,3.0,2.0,2.0,Papá promedio
+2.0,5.0,4.0,6.0,1  Muy desafavorable,1  Muy desafavorable,3.0,3.0,4.0,3.0,2.0,Papá primerizo
+5.0,5.0,4.0,4.0,5.0,5.0,4.0,4.0,4.0,4.0,2.0,Papá primerizo
+3.0,5.0,5.0,5.0,2.0,2.0,5.0,5.0,4.0,4.0,2.0,Papá primerizo
+6.0,6.0,5.0,6.0,5.0,5.0,5.0,5.0,5.0,3.0,3.0,Papá experto
+3.0,5.0,5.0,5.0,4.0,3.0,4.0,4.0,4.0,4.0,2.0,Papá promedio
+3.0,4.0,4.0,6.0,1  Muy desafavorable,1  Muy desafavorable,5.0,5.0,4.0,4.0,2.0,Papá promedio
+4.0,5.0,5.0,5.0,5.0,5.0,5.0,4.0,5.0,4.0,3.0,Papá promedio
+3.0,6.0,6.0,6.0,4.0,3.0,3.0,3.0,3.0,2.0,2.0,Papá primerizo
+3.0,4.0,4.0,3.0,2.0,3.0,4.0,4.0,5.0,5.0,2.0,Papá primerizo
+7  Muy preferida,5.0,5.0,4.0,7  Muy favorable,7  Muy favorable,5.0,5.0,5.0,5.0,3.0,Papá primerizo
+4.0,5.0,5.0,4.0,5.0,5.0,4.0,3.0,3.0,1  Muy desafavorable,1.0,Papá promedio
+5.0,5.0,4.0,4.0,5.0,5.0,3.0,3.0,4.0,4.0,2.0,Papá experto
+3.0,5.0,5.0,5.0,4.0,4.0,3.0,3.0,4.0,3.0,2.0,Papá primerizo
+4.0,5.0,5.0,6.0,5.0,5.0,4.0,4.0,3.0,1  Muy desafavorable,2.0,Papá experto
+2.0,5.0,5.0,5.0,2.0,2.0,3.0,3.0,3.0,4.0,2.0,Papá experto
+2.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,2.0,Papá primerizo
+2.0,3.0,2.0,3.0,2.0,2.0,3.0,3.0,3.0,2.0,1.0,Papá experto
+4.0,4.0,4.0,5.0,4.0,3.0,3.0,3.0,4.0,3.0,1.0,Papá experto
+7  Muy preferida,5.0,5.0,6.0,7  Muy favorable,7  Muy favorable,5.0,4.0,4.0,4.0,3.0,Papá primerizo
+4.0,6.0,6.0,4.0,3.0,4.0,3.0,2.0,2.0,1  Muy desafavorable,1.0,Papá promedio
+1  No se prefiere,4.0,4.0,3.0,1  Muy desafavorable,2.0,3.0,3.0,3.0,2.0,1.0,Papá primerizo
+3.0,4.0,4.0,3.0,3.0,4.0,4.0,4.0,3.0,4.0,1.0,Papá experto
+4.0,6.0,5.0,5.0,5.0,4.0,5.0,5.0,5.0,4.0,3.0,Papá promedio
